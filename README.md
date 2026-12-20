@@ -16,7 +16,10 @@ Análise exploratória dos resultados e dos gols da Champions League em uma temp
 ## Principais resultados
 
 - Vitórias do Team 1: 50,2%. Empates: 22,6%. Vitórias do Team 2: 27,2%
-- [PREENCHER: média de gols por fase (coluna `Stage`), com o número de jogos de cada fase]
+- [Group         96
+  Knockout      26
+  Qualifying    92
+  gols feitos por cada fase da Champions league]
 
 ## Limitações
 
