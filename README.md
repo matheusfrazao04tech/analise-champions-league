@@ -1,4 +1,5 @@
 # Análise da UEFA Champions League 2015-16
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/matheusfrazao04tech/analise-champions-league/blob/main/Analise_champions.ipynb)
 
 Análise exploratória dos resultados e dos gols da Champions League em uma temporada, com Python e Pandas.
 
