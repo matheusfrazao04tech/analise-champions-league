@@ -15,11 +15,11 @@ Análise exploratória dos resultados e dos gols da Champions League em uma temp
 
 ## Principais resultados
 
-- Vitórias do Team 1: 50,2%. Empates: 22,6%. Vitórias do Team 2: 27,2%
-- [Group         96
-  Knockout      26
-  Qualifying    92
-  gols feitos por cada fase da Champions league]
+- **Resultado das partidas:** Team 1 venceu **50,2%**, empates somaram **22,6%** e Team 2 venceu **27,2%**.
+- **Gols por fase (total):**
+  - Fase qualificatória (`Qualifying`): **92 gols**
+  - Fase de grupos (`Group`): **96 gols**
+  - Mata-mata (`Knockout`): **26 gols**
 
 ## Limitações
 
