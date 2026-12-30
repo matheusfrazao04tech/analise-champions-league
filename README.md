@@ -22,6 +22,9 @@ Análise exploratória dos resultados e dos gols da Champions League em uma temp
   - Fase de grupos (`Group`): **96 gols**
   - Mata-mata (`Knockout`): **26 gols**
 
+![Resultados do Team 1, empates e Team 2](images/champions_resultados.png)
+![Média de gols por fase](images/champions_gols_por_fase.png)
+
 ## Limitações
 
 - Apenas uma temporada, então as conclusões não se generalizam para a história da competição
